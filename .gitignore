@@ -1,0 +1,13 @@
+# Build output
+/blackjack
+a.out
+
+# Object / compiled files
+*.o
+*.obj
+
+# Debug / editor artifacts
+*.dSYM/
+.vscode/
+.idea/
+*.swp
